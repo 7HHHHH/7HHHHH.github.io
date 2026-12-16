@@ -1,7 +1,1 @@
-"zhou":
-  - firstname: ["Sihang", "S."]
-    url: https://scholar.google.com/citations?user=p9Se8kYAAAAJ
-
-"xu":
-  - firstname: ["Ke", "K."]
-    url: https://xuke225.github.io/
+# Optional co-author links for bibliography entries (left empty so advisor/co-author names are not repeatedly hyperlinked)
