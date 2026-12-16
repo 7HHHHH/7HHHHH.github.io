@@ -88,18 +88,6 @@ cv:
         url: https://ijcai.org/proceedings/2025/327
         summary: "Combines latent soft reasoning paths, dual-encoder retrieval, and explicit-path reranking; achieves 70.5 / 43.1 / 40.9 MRR (%) on WN18RR, FB15k-237, and Wikidata5M-Trans."
 
-      - title: "Enhancing Zero-Shot Anomaly Detection: CLIP-SAM Collaboration with Cascaded Prompts"
-        authors:
-          - Yanning Hou
-          - "Ke Xu†"
-          - Junfa Li
-          - Yanran Ruan
-          - Jianfeng Qiu
-        publisher: PRCV 2024 (CCF C)
-        releaseDate: 2024
-        url: https://link.springer.com/chapter/10.1007/978-981-97-8490-5_4
-        summary: "Two-stage CLIP-SAM collaboration framework with Co-Feature Point Prompt Generation and Cascaded Prompts for zero-shot anomaly segmentation."
-
       - title: "AtomicRAG: Atom-Entity Graphs for Retrieval-Augmented Generation"
         authors:
           - Yanning Hou

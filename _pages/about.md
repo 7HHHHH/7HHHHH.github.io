@@ -35,6 +35,6 @@ My research centers on two interconnected directions:
 - **GraphRAG, Retrieval Agents & Agent Memory:** Designing structured retrieval interfaces, non-myopic reinforcement learning credit assignment, traceable atom-entity knowledge graphs, and long-term conversational memory for LLM agents (*Harness-G*, *AtomicRAG*, *SRP-KGC*, *AutoViewMem*).
 - **Zero-Shot Visual Anomaly Detection & Efficient Vision Models:** Building language-free and computation-efficient anomaly detection frameworks via Vision Transformers, defect-preserving token pruning, frequency-deviation anchoring, and 3D multi-view fusion (*VisualAD*, *KeepAD*, *FreqAnchorAD*, *CoGeoAD*).
 
-I have published papers at top venues including **AAAI**, **CVPR**, **ICML**, **IJCAI**, and **PRCV**, and received the **National Scholarship for Postgraduates (2026)**. I also enjoy building lightweight open-source tools and skills for research workflows.
+I have published papers at top venues including **AAAI**, **CVPR**, **ICML**, and **IJCAI**, and received the **National Scholarship for Postgraduates (2026)**. I also enjoy building lightweight open-source tools and skills for research workflows.
 
 Feel free to reach out via [email](mailto:hyn241513@gmail.com) for research discussions, collaborations, or internship opportunities. You can also view my [publications](/publications/), [projects](/projects/), and [CV](/cv/).

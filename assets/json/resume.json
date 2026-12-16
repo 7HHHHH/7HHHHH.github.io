@@ -85,13 +85,6 @@
       "releaseDate": "2025",
       "url": "https://ijcai.org/proceedings/2025/327",
       "summary": "First author. Latent soft reasoning paths aligned with explicit paths for knowledge graph completion."
-    },
-    {
-      "name": "Enhancing Zero-Shot Anomaly Detection: CLIP-SAM Collaboration with Cascaded Prompts",
-      "publisher": "PRCV 2024 (CCF C)",
-      "releaseDate": "2024",
-      "url": "https://link.springer.com/chapter/10.1007/978-981-97-8490-5_4",
-      "summary": "First author. Two-stage CLIP-SAM collaboration with cascaded prompts for zero-shot anomaly segmentation."
     }
   ],
   "skills": [
