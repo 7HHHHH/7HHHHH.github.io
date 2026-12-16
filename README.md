@@ -19,4 +19,4 @@ Personal academic homepage for **Yanning Hou (侯衍宁)**, built with [al-folio
 docker compose up
 ```
 
-Then visit `http://127.0.0.1:8080`.
+Then visit `http://127.0.0.1:4000`.
