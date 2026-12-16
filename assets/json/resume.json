@@ -1,0 +1,133 @@
+{
+  "basics": {
+    "name": "Yanning Hou",
+    "label": "Master's Student · LLM / Agent / RAG & Visual Anomaly Detection",
+    "image": "",
+    "email": "hyn241513@gmail.com",
+    "url": "https://7hhhhh.github.io",
+    "summary": "Master's student at the National University of Defense Technology (NUDT), researching GraphRAG, RL search agents, agent memory, and zero-shot visual anomaly detection.",
+    "location": {
+      "city": "Changsha",
+      "region": "Hunan",
+      "countryCode": "CN"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "7HHHHH",
+        "url": "https://github.com/7HHHHH"
+      },
+      {
+        "network": "Google Scholar",
+        "username": "ayJwY9QAAAAJ",
+        "url": "https://scholar.google.com.hk/citations?user=ayJwY9QAAAAJ&hl=en"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "National University of Defense Technology (NUDT)",
+      "location": "Changsha, China",
+      "url": "https://www.nudt.edu.cn/",
+      "studyType": "Master's Student (Expected)",
+      "startDate": "2025",
+      "endDate": "2028",
+      "highlights": [
+        "Advisor: Sihang Zhou",
+        "Award: National Scholarship for Postgraduates (2026)"
+      ]
+    },
+    {
+      "institution": "Anhui University",
+      "location": "Hefei, China",
+      "url": "https://www.ahu.edu.cn/",
+      "studyType": "Bachelor's Degree",
+      "startDate": "2021",
+      "endDate": "2025",
+      "highlights": [
+        "Advisor: Ke Xu"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "National Scholarship for Postgraduates",
+      "date": "2026",
+      "awarder": "National University of Defense Technology",
+      "summary": "Awarded for outstanding graduate research performance."
+    }
+  ],
+  "publications": [
+    {
+      "name": "Harness-G: A Graph-Structured Harness for Search Agents",
+      "publisher": "AAAI 2027 (CCF A)",
+      "releaseDate": "2027",
+      "url": "https://arxiv.org/abs/2607.27652",
+      "summary": "First author. Graph-structured retrieval interface and Structured Non-myopic Credit (SNC) for RL search agents."
+    },
+    {
+      "name": "VisualAD: Language-Free Zero-Shot Anomaly Detection via Vision Transformer",
+      "publisher": "CVPR 2026 (CCF A)",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2603.07952",
+      "summary": "First author. Purely visual zero-shot anomaly detection framework evaluated across 13 industrial and medical benchmarks."
+    },
+    {
+      "name": "CoGeoAD: Hierarchical Color-Geometric Fusion with Multi-View Attention for Zero-Shot 3D Anomaly Detection",
+      "publisher": "ICML 2026 (CCF A)",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2606.25273",
+      "summary": "Unified CLIP-based framework fusing multi-view 2D color and 3D geometric features for zero-shot 3D anomaly detection."
+    },
+    {
+      "name": "Soft Reasoning Paths for Knowledge Graph Completion",
+      "publisher": "IJCAI 2025 (CCF A)",
+      "releaseDate": "2025",
+      "url": "https://ijcai.org/proceedings/2025/327",
+      "summary": "First author. Latent soft reasoning paths aligned with explicit paths for knowledge graph completion."
+    },
+    {
+      "name": "Enhancing Zero-Shot Anomaly Detection: CLIP-SAM Collaboration with Cascaded Prompts",
+      "publisher": "PRCV 2024 (CCF C)",
+      "releaseDate": "2024",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-97-8490-5_4",
+      "summary": "First author. Two-stage CLIP-SAM collaboration with cascaded prompts for zero-shot anomaly segmentation."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Models and Training",
+      "icon": "fa-solid fa-microchip",
+      "keywords": ["Python", "PyTorch", "Transformers", "GRPO", "VERL", "Ray", "vLLM", "FSDP"]
+    },
+    {
+      "name": "Retrieval and Systems",
+      "icon": "fa-solid fa-diagram-project",
+      "keywords": ["BGE", "Personalized PageRank", "Knowledge Graphs", "FastAPI", "asyncio", "Caching", "Evaluation"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Chinese",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Research Interests",
+      "icon": "fa-solid fa-magnifying-glass-chart",
+      "keywords": [
+        "GraphRAG",
+        "LLM Search Agents",
+        "Agent Memory",
+        "Knowledge Graph Reasoning",
+        "Zero-Shot Anomaly Detection",
+        "Efficient Vision Models"
+      ]
+    }
+  ]
+}

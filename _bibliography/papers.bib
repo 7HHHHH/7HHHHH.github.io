@@ -1,0 +1,206 @@
+---
+---
+
+@inproceedings{hou2027harnessg,
+  abbr        = {AAAI},
+  category    = {accepted},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {Harness-G: A Graph-Structured Harness for Search Agents},
+  author      = {Hou*, Yanning and Chen*, Haoyuan and Zhou†, Sihang and Chen, Xiaoshu and Liu, Xirui and Yuan, Duanyang and Meng, Lingyuan and Wang, Siwei and Liu, Quan and Huang, Jian},
+  booktitle   = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
+  year        = {2027},
+  arxiv       = {2607.27652},
+  code        = {https://github.com/7HHHHH/Harness-G},
+  preview     = {harness_g.png},
+  annotation  = {* Equal contribution<br>† Corresponding author},
+  abstract    = {Reinforcement learning (RL) search agents commonly model retrieval as free-form natural-language query generation and optimize multi-turn interactions using final-answer rewards. Current studies mainly improve training with denser or more structured credit signals, but rarely examine whether retrieval is properly formulated at the policy-environment interface. We observe pronounced retrieval aliasing during Search-R1 training: rollouts for the same question continue to generate distinct query strings, yet their accumulated evidence sets increasingly overlap. We call this phenomenon retrieval-equivalence collapse; in this regime, trajectories approach utility equivalence with respect to retrieval decisions, leaving within-group returns with little effective retrieval contrast. To address this problem, we propose Harness-G, a graph-structured retrieval framework that redesigns this interface. It reformulates free-form query generation as finite action selection: the policy selects an evidence sentence or entity, or chooses to answer, while the environment constructs the menu, tracks retrieval state, and validates and executes each choice. Building on this interface, we introduce Structured Non-myopic Credit (SNC), which uses a frozen answer scorer to compare the selected action with its alternatives and assigns downstream gains to the earlier actions that enabled them. Across six QA benchmarks, Harness-G achieves the highest average F1 at both evaluated model scales, outperforming the strongest baseline, Graph-R1, by 10.74 points at 1.5B and 3.98 points at 3B.}
+}
+
+@inproceedings{hou2026visualad,
+  abbr        = {CVPR},
+  category    = {accepted},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {VisualAD: Language-Free Zero-Shot Anomaly Detection via Vision Transformer},
+  author      = {Hou, Yanning and Li, Peiyuan and Liu, Zirui and Wang, Yitong and Ruan, Yanran and Qiu, Jianfeng and Xu, Ke},
+  booktitle   = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year        = {2026},
+  arxiv       = {2603.07952},
+  code        = {https://github.com/7HHHHH/VisualAD},
+  preview     = {visualad.png},
+  abstract    = {Zero-shot anomaly detection (ZSAD) requires detecting and localizing anomalies without access to target-class anomaly samples. Mainstream methods rely on vision-language models (VLMs) such as CLIP, building hand-crafted or learned prompt sets for normal and abnormal semantics and computing image-text similarities. While effective, this paradigm depends on a text encoder and cross-modal alignment, which can lead to training instability and parameter redundancy. This work revisits the necessity of the text branch in ZSAD and presents VisualAD, a purely visual framework built on Vision Transformers. We introduce two learnable tokens within a frozen backbone to directly encode normality and abnormality. Additionally, we incorporate a Spatial-Aware Cross-Attention (SCA) module and a lightweight Self-Alignment Function (SAF): SCA injects fine-grained spatial information into the tokens, and SAF recalibrates patch features before anomaly scoring. VisualAD achieves state-of-the-art performance on 13 zero-shot anomaly detection benchmarks spanning industrial and medical domains, and adapts seamlessly to pretrained vision backbones such as the CLIP image encoder and DINOv2.}
+}
+
+@inproceedings{xu2026cogeoad,
+  abbr        = {ICML},
+  category    = {accepted},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {CoGeoAD: Hierarchical Color-Geometric Fusion with Multi-View Attention for Zero-Shot 3D Anomaly Detection},
+  author      = {Xu, Ke and Wang, Xinle and Hou, Yanning and Ma, Xueliang and Xie, Juan and Qiu, Jianfeng},
+  booktitle   = {Proceedings of the International Conference on Machine Learning (ICML)},
+  year        = {2026},
+  arxiv       = {2606.25273},
+  code        = {https://github.com/kingdomShu/CoGeoAD},
+  preview     = {cogeoad.png},
+  abstract    = {Zero-shot 3D anomaly detection is essential for industrial quality inspection, where labeled anomaly samples are scarce. Meanwhile, existing methods lack an effective mechanism to fuse complementary 2D color images with 3D geometric structures, limiting their ability to detect both surface and structural defects in a unified framework. To address these issues, we propose CoGeoAD, a unified CLIP-based framework that fuses color and geometric features by constructing pixel-aligned paired multi-view images. The framework introduces a Data-Driven Multi-View Attention (MVA) mechanism to adaptively aggregate 3D features and a Multi-Stage Color-Geometric Fusion (MS-CGF) module to hierarchically integrate multi-level features from both modalities. Extensive experiments on the MVTec3D-AD and Eyecandies benchmarks demonstrate that CoGeoAD achieves state-of-the-art performance, effectively capturing both structural and textural anomalies in complex industrial scenarios.}
+}
+
+@inproceedings{hou2025srpkgc,
+  abbr        = {IJCAI},
+  category    = {accepted},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {Soft Reasoning Paths for Knowledge Graph Completion},
+  author      = {Hou, Yanning and Zhou, Sihang and Liang, Ke and Meng, Lingyuan and Chen, Xiaoshu and Xu, Ke and Wang, Siwei and Liu, Xinwang and Huang, Jian},
+  booktitle   = {Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence (IJCAI)},
+  pages       = {2937--2945},
+  year        = {2025},
+  html        = {https://ijcai.org/proceedings/2025/327},
+  arxiv       = {2505.03285},
+  code        = {https://github.com/7HHHHH/SRP-KGC},
+  preview     = {srp_kgc.png},
+  abstract    = {Reasoning paths are reliable information in knowledge graph completion (KGC) in which algorithms can find strong clues of the actual relation between entities. However, in real-world applications, it is difficult to guarantee that computationally affordable paths exist toward all candidate entities, and prediction accuracy drops significantly when paths are absent. To make the algorithm more robust against missing paths, we introduce soft reasoning paths: a learnable latent path embedding concatenated to each relation and aligned with explicit reasoning paths. In addition, we introduce a hierarchical ranking strategy that combines dual-encoder retrieval with explicit-path reranking, achieving 70.5, 43.1, and 40.9 MRR (%) on WN18RR, FB15k-237, and Wikidata5M-Trans.}
+}
+
+@inproceedings{hou2024clipsam,
+  abbr        = {PRCV},
+  category    = {accepted},
+  bibtex_show = {true},
+  selected    = {false},
+  title       = {Enhancing Zero-Shot Anomaly Detection: CLIP-SAM Collaboration with Cascaded Prompts},
+  author      = {Hou, Yanning and Xu†, Ke and Li, Junfa and Ruan, Yanran and Qiu, Jianfeng},
+  booktitle   = {Chinese Conference on Pattern Recognition and Computer Vision (PRCV)},
+  volume      = {LNCS 15032},
+  pages       = {46--60},
+  year        = {2024},
+  doi         = {10.1007/978-981-97-8490-5_4},
+  html        = {https://link.springer.com/chapter/10.1007/978-981-97-8490-5_4},
+  arxiv       = {2510.11028},
+  annotation  = {† Corresponding author},
+  abstract    = {This paper proposes a novel two-stage framework for zero-shot anomaly segmentation in industrial anomaly detection that leverages the anomaly localization capability of CLIP and the boundary perception ability of SAM. First, the Co-Feature Point Prompt Generation (PPG) module collaboratively utilizes CLIP and SAM to generate positive and negative point prompts, guiding SAM to focus on anomalous regions rather than whole objects. Second, the Cascaded Prompts for SAM (CPS) module employs hybrid prompts cascaded with a lightweight decoder of SAM to achieve precise anomaly segmentation.}
+}
+
+@article{hou2026atomicrag,
+  abbr        = {Under Review},
+  category    = {preprint},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {AtomicRAG: Atom-Entity Graphs for Retrieval-Augmented Generation},
+  author      = {Hou, Yanning and Yuan, Duanyang and Zhou, Sihang and Chen, Xiaoshu and Liang, Ke and Wang, Siwei and Liu, Xinwang and Huang, Jian},
+  journal     = {arXiv preprint arXiv:2604.20844 (Under Review at ACM TOIS)},
+  year        = {2026},
+  arxiv       = {2604.20844},
+  code        = {https://github.com/7HHHHH/AtomicRAG},
+  preview     = {atomicrag.png},
+  abstract    = {Recent GraphRAG methods integrate graph structures into text indexing and retrieval using knowledge graph triples to connect text chunks. However, treating text chunks as the basic unit rigidly groups multiple atomic facts together, and triple-based entity linking is sensitive to relation-extraction errors. We propose the Atom-Entity Graph (AEG), storing knowledge as self-contained, traceable knowledge atoms rather than coarse text chunks. Combining atomic question decomposition, Personalized PageRank, and relevance-based evidence filtering (Atomic Sieve), AtomicRAG outperforms strong RAG baselines across five public benchmarks, achieving 64.9 ACC (+6.6 over HippoRAG2) and 0.79 s/query retrieval latency on Medical.}
+}
+
+@article{hou2026keepad,
+  abbr        = {Under Review},
+  category    = {preprint},
+  bibtex_show = {true},
+  selected    = {false},
+  title       = {Keep the Needle, Prune the Haystack: Defect-Preserving Token Pruning for Efficient Zero-Shot Anomaly Detection},
+  author      = {Hou, Yanning and Zhang, Jingyuan and Wang, Xiaoyun and Ma, Qixiang and Zhou, Sihang and Xu, Ke},
+  journal     = {arXiv preprint arXiv:2608.03681 (Under Review)},
+  year        = {2026},
+  arxiv       = {2608.03681},
+  website     = {https://github.com/7HHHHH/KeepAD},
+  preview     = {keepad.png},
+  abstract    = {Existing zero-shot visual anomaly detection methods perform dense computation over all images and spatial tokens, even though normal samples dominate and defects occupy small regions. We propose KeepAD, a defect-preserving token pruning framework that formulates token selection as high-recall, anomaly-aware routing. Combining coverage-preserving early selection with anomaly rescue, prototype-guided deep selection under an image-adaptive token budget, and dense-to-sparse self-distillation, KeepAD retains under 20% of tokens in the main setting while limiting mean image- and pixel-level AUROC degradation to at most 2.7 percentage points across 13 industrial and medical benchmarks.}
+}
+
+@article{qiu2026freqanchorad,
+  abbr        = {Under Review},
+  category    = {preprint},
+  bibtex_show = {true},
+  selected    = {false},
+  title       = {FreqAnchorAD: Language-Free Zero-Shot Anomaly Detection via Frequency-Deviation Anchoring},
+  author      = {Qiu, Jianfeng and Li, Peiyuan and Xie, Juan and Ma, Xueliang and Zhou, Sihang and Hou†, Yanning and Xu†, Ke},
+  journal     = {arXiv preprint arXiv:2608.00695 (Under Review)},
+  year        = {2026},
+  arxiv       = {2608.00695},
+  preview     = {freqanchorad.png},
+  annotation  = {† Corresponding author},
+  abstract    = {Existing zero-shot anomaly detection methods perform discrimination primarily in spatial feature spaces, overlooking spatial-frequency deviations induced by subtle defects across low-, middle-, and high-frequency bands. We propose FreqAnchorAD, combining a Local Frequency Compensation Module (LFCM), a Frequency-Deviation Anchor Projector (FDAP), and Asymmetric Anchor Supervision (AAS). Experiments on 13 industrial and medical benchmarks demonstrate state-of-the-art mean performance in image-level anomaly recognition and pixel-level defect localization.}
+}
+
+@article{xu2026retttad,
+  abbr        = {Preprint},
+  category    = {preprint},
+  bibtex_show = {true},
+  selected    = {false},
+  title       = {ReTTT-AD: Test-Time Training Neighborhood Prediction for Zero-Shot Anomaly Detection},
+  author      = {Xu, Ke and Li, Peiyuan and Hou, Yanning and Fan, Minghan and Qiu, Jianfeng},
+  journal     = {arXiv preprint arXiv:2611.41558},
+  year        = {2026},
+  arxiv       = {2611.41558},
+  abstract    = {Dominant zero-shot anomaly detection methods rely on prototype matching learned on auxiliary datasets, limiting generalization under unseen anomalies and neglecting intra-image local context. We propose ReTTT-AD, using a Residual Local-TTT Block (RL-TTT) that adapts a spatially shared predictor via a single-step Test-Time Training update on each test image, paired with Normal-Tail Regularization and Global Anomaly Readout across 14 industrial and medical benchmarks.}
+}
+
+@article{zhang2026difit,
+  abbr        = {Preprint},
+  category    = {preprint},
+  bibtex_show = {true},
+  selected    = {false},
+  title       = {DiFiT: Distribution-Fidelity-guided Visual Token Pruning for Multimodal Large Language Models},
+  author      = {Zhang, Jingyuan and Niu, Nihao and Lv, Xinyang and Han, Beibei and Wang, Xiaoyun and Hou, Yanning and Xu, Ke},
+  journal     = {arXiv preprint arXiv:2611.15069},
+  year        = {2026},
+  arxiv       = {2611.15069},
+  abstract    = {Visual token pruning reduces inference cost for multimodal large language models, yet can introduce predictive distribution drift even when greedy answers remain unchanged. We propose DiFiT, combining Dual-View Distillation, a learned differentiable Top-K scorer, and a multi-budget mask objective over a frozen backbone to preserve response distribution fidelity under aggressive visual token compression.}
+}
+
+@article{cao2026autoviewmem,
+  abbr        = {Preprint},
+  category    = {preprint},
+  bibtex_show = {true},
+  selected    = {false},
+  title       = {AutoViewMem: Self-Configuring Orthogonal Views for Conversational Long-Term Memory},
+  author      = {Cao, Zijie and Qu, Xijun and Gu, Zhicheng and Chen, Xiaoshu and Yuan, Duanyang and Hou, Yanning and Zhou, Sihang and Gong, Jianxing and Huang, Jian and Mei, Yang},
+  journal     = {arXiv preprint arXiv:2609.21940},
+  year        = {2026},
+  arxiv       = {2609.21940},
+  abstract    = {We present AutoViewMem, a data-driven framework that organizes long-term conversational memory for LLM agents into self-configuring, low-overlap semantic views before indexing. By shifting semantic disentanglement from retrieval time to write time and applying offline consolidation, AutoViewMem improves long-horizon QA and personalization on LoCoMo and PersonaMem under a simple top-K retrieval pipeline.}
+}
+
+@article{liu2026drive,
+  abbr        = {Preprint},
+  category    = {preprint},
+  bibtex_show = {true},
+  selected    = {false},
+  title       = {DRIVE: Modeling Skills at the Reasoning and Interaction Levels for Web Agents under Continual Learning},
+  author      = {Liu, Xirui and Zhou, Sihang and Hou, Yanning and Zhou, Rong and Chen, Haoyuan and He, Maolin and Wang, Siwei and Chen, Hao and Huang, Jian},
+  journal     = {arXiv preprint arXiv:2605.23939},
+  year        = {2026},
+  arxiv       = {2605.23939},
+  abstract    = {We propose DRIVE, a dual-level skill modeling framework for web agents under continual learning that disentangles transferable natural-language reasoning skills from executable programmatic interaction skills, coordinated by scene-aware retrieval and skill-level reflection across WebArena domains.}
+}
+
+@article{yuan2026travel,
+  abbr        = {Preprint},
+  category    = {preprint},
+  bibtex_show = {true},
+  selected    = {false},
+  title       = {Decoupled Travel Planning with Behavior Forest},
+  author      = {Yuan, Duanyang and Zhou, Sihang and Hou, Yanning and Chen, Xiaoshu and Chen, Haoyuan and Liang, Ke and Liu, Jiyuan and Ma, Chuan and Liu, Xinwang and Huang, Jian},
+  journal     = {arXiv preprint arXiv:2604.21354},
+  year        = {2026},
+  arxiv       = {2604.21354},
+  abstract    = {We propose Behavior Forest for multi-constraint travel planning, structuring decision-making into a forest of parallel behavior trees with global coordination to decouple local subtask constraints from global constraints, improving performance on TravelPlanner and ChinaTravel.}
+}
+
+@article{hou2025stackclip,
+  abbr        = {Preprint},
+  category    = {preprint},
+  bibtex_show = {true},
+  selected    = {false},
+  title       = {StackCLIP: Clustering-Driven Stacked Prompt in Zero-Shot Industrial Anomaly Detection},
+  author      = {Hou, Yanning and Ruan, Yanran and Li, Junfa and Wang, Shanshan and Qiu, Jianfeng and Xu, Ke},
+  journal     = {arXiv preprint arXiv:2506.23577},
+  year        = {2025},
+  arxiv       = {2506.23577},
+  abstract    = {To improve cross-category generalization in CLIP-based zero-shot industrial anomaly detection, we propose StackCLIP, featuring Clustering-Driven Stacked Prompts (CSP), Ensemble Feature Alignment (EFA), and Regulating Prompt Learning (RPL), evaluated across seven industrial anomaly detection benchmarks.}
+}

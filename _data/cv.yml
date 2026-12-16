@@ -1,0 +1,179 @@
+cv:
+  name: Yanning Hou
+  label: Master's Student · LLM / Agent / RAG & Visual Anomaly Detection
+  email: hyn241513@gmail.com
+  location: Changsha, China
+  image: ""
+  summary: Master's student at the National University of Defense Technology (NUDT), focusing on GraphRAG, RL search agents, agent memory, and zero-shot visual anomaly detection.
+
+  social_networks:
+    - network: GitHub
+      username: 7HHHHH
+    - network: Google Scholar
+      username: ayJwY9QAAAAJ
+
+  sections:
+    Education:
+      - institution: National University of Defense Technology (NUDT)
+        location: Changsha, China
+        url: https://www.nudt.edu.cn/
+        area: Graduate Research (LLM Agents, GraphRAG & Anomaly Detection)
+        studyType: Master's Student (Expected)
+        start_date: 2025
+        end_date: 2028
+        highlights:
+          - "Advisor: Sihang Zhou"
+          - "Award: National Scholarship for Postgraduates (2026)"
+
+      - institution: Anhui University
+        location: Hefei, China
+        url: https://www.ahu.edu.cn/
+        area: Undergraduate Studies
+        studyType: Bachelor's Degree
+        start_date: 2021
+        end_date: 2025
+        highlights:
+          - "Advisor: Ke Xu"
+
+    Awards:
+      - title: National Scholarship for Postgraduates
+        date: 2026
+        awarder: National University of Defense Technology
+        summary: Awarded for outstanding graduate research performance.
+
+    Publications:
+      - title: "Harness-G: A Graph-Structured Harness for Search Agents"
+        authors:
+          - "Yanning Hou*"
+          - "Haoyuan Chen*"
+          - "Sihang Zhou†"
+          - "et al."
+        publisher: AAAI 2027 (CCF A)
+        releaseDate: 2027
+        url: https://arxiv.org/abs/2607.27652
+        summary: "Addresses retrieval-equivalence collapse with graph-structured actions and Structured Non-myopic Credit (SNC), improving six-benchmark mean F1 over Graph-R1 by 10.74 / 3.98 points at 1.5B / 3B."
+
+      - title: "VisualAD: Language-Free Zero-Shot Anomaly Detection via Vision Transformer"
+        authors:
+          - Yanning Hou
+          - Peiyuan Li
+          - Zirui Liu
+          - "et al."
+        publisher: CVPR 2026 (CCF A)
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2603.07952
+        summary: "Vision-only ZSAD framework with Spatial-Aware Cross-Attention (SCA) and Self-Alignment Function (SAF); evaluated on 13 benchmarks, reaching 84.7 / 95.8 image/pixel AUROC on VisA (CLIP variant)."
+
+      - title: "CoGeoAD: Hierarchical Color-Geometric Fusion with Multi-View Attention for Zero-Shot 3D Anomaly Detection"
+        authors:
+          - Ke Xu
+          - Xinle Wang
+          - Yanning Hou
+          - Xueliang Ma
+          - Juan Xie
+          - Jianfeng Qiu
+        publisher: ICML 2026 (CCF A)
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2606.25273
+        summary: "Unified CLIP-based framework fusing pixel-aligned multi-view 2D color and 3D geometric features via Multi-View Attention and Multi-Stage Color-Geometric Fusion."
+
+      - title: "Soft Reasoning Paths for Knowledge Graph Completion"
+        authors:
+          - Yanning Hou
+          - Sihang Zhou
+          - Ke Liang
+          - "et al."
+        publisher: IJCAI 2025 (CCF A)
+        releaseDate: 2025
+        url: https://ijcai.org/proceedings/2025/327
+        summary: "Combines latent soft reasoning paths, dual-encoder retrieval, and explicit-path reranking; achieves 70.5 / 43.1 / 40.9 MRR (%) on WN18RR, FB15k-237, and Wikidata5M-Trans."
+
+      - title: "Enhancing Zero-Shot Anomaly Detection: CLIP-SAM Collaboration with Cascaded Prompts"
+        authors:
+          - Yanning Hou
+          - "Ke Xu†"
+          - Junfa Li
+          - Yanran Ruan
+          - Jianfeng Qiu
+        publisher: PRCV 2024 (CCF C)
+        releaseDate: 2024
+        url: https://link.springer.com/chapter/10.1007/978-981-97-8490-5_4
+        summary: "Two-stage CLIP-SAM collaboration framework with Co-Feature Point Prompt Generation and Cascaded Prompts for zero-shot anomaly segmentation."
+
+      - title: "AtomicRAG: Atom-Entity Graphs for Retrieval-Augmented Generation"
+        authors:
+          - Yanning Hou
+          - Duanyang Yuan
+          - Sihang Zhou
+          - "et al."
+        publisher: ACM TOIS (CCF A), Under Review
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2604.20844
+        summary: "Combines traceable atom-entity graphs, atomic question decomposition, Personalized PageRank, and evidence filtering; achieves 64.9 ACC (+6.6 over HippoRAG2) and 0.79 s/query retrieval latency on Medical."
+
+      - title: "Keep the Needle, Prune the Haystack: Defect-Preserving Token Pruning for Efficient Zero-Shot Anomaly Detection (KeepAD)"
+        authors:
+          - Yanning Hou
+          - Jingyuan Zhang
+          - Xiaoyun Wang
+          - Qixiang Ma
+          - Sihang Zhou
+          - Ke Xu
+        publisher: Under Review
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2608.03681
+        summary: "Retains under 20% of visual tokens in the main setting with mean image/pixel AUROC drop of at most 2.7 points across 13 industrial and medical benchmarks."
+
+      - title: "FreqAnchorAD: Language-Free Zero-Shot Anomaly Detection via Frequency-Deviation Anchoring"
+        authors:
+          - Jianfeng Qiu
+          - Peiyuan Li
+          - Juan Xie
+          - Xueliang Ma
+          - Sihang Zhou
+          - "Yanning Hou†"
+          - "Ke Xu†"
+        publisher: Under Review
+        releaseDate: 2026
+        url: https://arxiv.org/abs/2608.00695
+        summary: "Combines Local Frequency Compensation, Frequency-Deviation Anchor Projection, and Asymmetric Anchor Supervision across 13 industrial and medical benchmarks."
+
+    Projects:
+      - name: Graph Retrieval, Retrieval Agents, and Knowledge Reasoning
+        summary: First-author research line spanning Harness-G, AtomicRAG, and SRP-KGC.
+        highlights:
+          - "Harness-G: Graph-structured action menu and Structured Non-myopic Credit (SNC) for RL search agents (+10.74 / +3.98 F1 over Graph-R1 at 1.5B / 3B)."
+          - "AtomicRAG: Traceable atom-entity graphs with PPR and Atomic Sieve (64.9 ACC, +6.6 over HippoRAG2; 0.79 s/query retrieval latency on Medical)."
+          - "SRP-KGC: Latent soft reasoning paths aligned with explicit paths (70.5 / 43.1 / 40.9 MRR % on WN18RR, FB15k-237, and Wikidata5M-Trans)."
+        start_date: 2024
+        end_date: Present
+
+      - name: Zero-Shot Anomaly Detection (AD)
+        summary: First- and corresponding-author research line spanning VisualAD, KeepAD, and FreqAnchorAD.
+        highlights:
+          - "VisualAD (First Author): Language-free ViT framework with SCA & SAF; 84.7 / 95.8 image/pixel AUROC on VisA (CLIP variant)."
+          - "KeepAD (First Author): Defect-preserving token pruning retaining under 20% tokens with <= 2.7 pt AUROC drop in the main setting."
+          - "FreqAnchorAD (Corresponding Author): Frequency-deviation anchoring evaluated on 13 industrial and medical benchmarks."
+        start_date: 2024
+        end_date: Present
+
+    Skills:
+      - name: Models and Training
+        icon: fa-solid fa-microchip
+        keywords: "Python, PyTorch, Transformers, GRPO, VERL, Ray, vLLM, FSDP"
+
+      - name: Retrieval and Systems
+        icon: fa-solid fa-diagram-project
+        keywords: "BGE, Personalized PageRank, Knowledge Graphs, FastAPI, asyncio, Caching, Evaluation"
+
+    Interests:
+      - name: Research Areas
+        icon: fa-solid fa-magnifying-glass-chart
+        keywords: "GraphRAG, LLM Search Agents, Agent Memory, Knowledge Graph Reasoning, Zero-Shot Anomaly Detection, Efficient Vision Models"
+
+    Languages:
+      - name: Chinese
+        summary: Native speaker
+
+      - name: English
+        summary: Fluent

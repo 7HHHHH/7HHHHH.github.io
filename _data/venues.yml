@@ -1,0 +1,27 @@
+"AAAI":
+  url: https://aaai.org/
+  color: "#00369f"
+
+"CVPR":
+  url: https://cvpr.thecvf.com/
+  color: "#1b5e91"
+
+"ICML":
+  url: https://icml.cc/
+  color: "#0b6e4f"
+
+"IJCAI":
+  url: https://www.ijcai.org/
+  color: "#7b2cbf"
+
+"PRCV":
+  url: https://link.springer.com/conference/prcv
+  color: "#2e7d32"
+
+"Under Review":
+  url: https://arxiv.org/
+  color: "#6c757d"
+
+"Preprint":
+  url: https://arxiv.org/
+  color: "#6c757d"
