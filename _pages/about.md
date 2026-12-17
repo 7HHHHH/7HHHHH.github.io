@@ -28,13 +28,15 @@ latest_posts:
   limit: 3
 ---
 
-I am a Master's student (2025–2028, expected) at the **National University of Defense Technology (NUDT)**, advised by Prof. [Sihang Zhou](https://scholar.google.com/citations?user=p9Se8kYAAAAJ). Prior to NUDT, I received my Bachelor's degree (2021–2025) from **Anhui University**, where I was advised by Prof. [Ke Xu](https://xuke225.github.io/).
+I am a Master's student (2025–2028, expected) at the **National University of Defense Technology (NUDT)**, advised by Prof. [Sihang Zhou](https://scholar.google.com/citations?user=p9Se8kYAAAAJ). Prior to joining NUDT, I received my Bachelor's degree (2021–2025) from **Anhui University**, where I began my research journey under the supervision of Prof. [Ke Xu](https://xuke225.github.io/).
 
-My research centers on two interconnected directions:
+Broadly, I am interested in building **structured, reliable, and computation-efficient AI systems**—exploring how explicit structure can replace brittle heuristics across both language agents and visual perception. On the LLM side, I study how graph-structured representations and action interfaces help agents retrieve grounded evidence, assign credit across multi-turn trajectories, and organize long-term memory. On the vision side, I investigate how frozen visual foundation models can detect and localize subtle anomalies across unseen industrial and medical domains without relying on fragile textual prompts or dense redundant tokens.
 
-- **GraphRAG, Retrieval Agents & Agent Memory:** Designing structured retrieval interfaces, non-myopic reinforcement learning credit assignment, traceable atom-entity knowledge graphs, and long-term conversational memory for LLM agents (*Harness-G*, *AtomicRAG*, *SRP-KGC*, *AutoViewMem*).
-- **Zero-Shot Visual Anomaly Detection & Efficient Vision Models:** Building language-free and computation-efficient anomaly detection frameworks via Vision Transformers, defect-preserving token pruning, frequency-deviation anchoring, and 3D multi-view fusion (*VisualAD*, *KeepAD*, *FreqAnchorAD*, *CoGeoAD*).
+My current research focuses on two directions:
 
-I have published papers at top venues including **AAAI**, **CVPR**, **ICML**, and **IJCAI**, and received the **National Scholarship for Postgraduates (2026)**. I also enjoy building lightweight open-source tools and skills for research workflows.
+- **GraphRAG & Retrieval Agents:** Graph-structured retrieval interfaces, RL search agents, and agent memory (*Harness-G*, *AtomicRAG*, *SRP-KGC*).
+- **Zero-Shot Anomaly Detection & Efficient Vision:** Language-free visual anomaly detection and defect-preserving token pruning (*VisualAD*, *KeepAD*, *FreqAnchorAD*).
 
-Feel free to reach out via [email](mailto:hyn241513@gmail.com) for research discussions, collaborations, or internship opportunities. You can also view my [publications](/publications/), [projects](/projects/), and [CV](/cv/).
+My work has been published at leading venues including **AAAI**, **CVPR**, **ICML**, and **IJCAI**, and recognized with the **National Scholarship for Postgraduates (2026)**. Beyond papers, I value reproducible code and practical research tooling—maintaining open-source implementations (such as [VisualAD](https://github.com/7HHHHH/VisualAD) and [Harness-G](https://github.com/7HHHHH/Harness-G)) alongside lightweight coding-agent skills including [latex-slides](https://github.com/7HHHHH/latex-slides) and [html-progress-report](https://github.com/7HHHHH/html-progress-report-skill).
+
+I am always glad to connect over shared research interests, collaborations, or research internship opportunities. Feel free to reach out via [email](mailto:hyn241513@gmail.com), explore my [projects](/projects/), or view my [CV](/cv/).
