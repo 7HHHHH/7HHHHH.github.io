@@ -16,7 +16,15 @@ Personal academic homepage for **Yanning Hou (侯衍宁)**, built with [al-folio
 ## Local Preview (Docker)
 
 ```bash
-docker compose up
+docker compose up -d --no-build
 ```
 
 Then visit `http://127.0.0.1:4000`.
+
+## Manual Deployment (Docker -> `gh-pages`)
+
+```bash
+./bin/deploy-docker.sh
+```
+
+This builds the production site locally in Docker and pushes the compiled static site (with `.nojekyll`) directly to the `gh-pages` branch.
