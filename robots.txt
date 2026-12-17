@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://7hhhhh.github.io/sitemap.xml
