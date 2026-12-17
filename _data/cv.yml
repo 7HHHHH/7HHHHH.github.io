@@ -157,7 +157,7 @@ cv:
     Interests:
       - name: Research Areas
         icon: fa-solid fa-magnifying-glass-chart
-        keywords: "GraphRAG, LLM Search Agents, Agent Memory, Knowledge Graph Reasoning, Zero-Shot Anomaly Detection, Efficient Vision Models"
+        keywords: "GraphRAG, LLM Search Agents, Agent Memory, Zero-Shot Anomaly Detection, Efficient Vision Models, Agent-Driven 3D Scene Construction, UAV Vision-Language Navigation (VLN), Sim-to-Real Transfer"
 
     Languages:
       - name: Chinese

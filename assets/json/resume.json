@@ -117,9 +117,11 @@
         "GraphRAG",
         "LLM Search Agents",
         "Agent Memory",
-        "Knowledge Graph Reasoning",
         "Zero-Shot Anomaly Detection",
-        "Efficient Vision Models"
+        "Efficient Vision Models",
+        "Agent-Driven 3D Scene Construction",
+        "UAV Vision-Language Navigation (VLN)",
+        "Sim-to-Real Transfer"
       ]
     }
   ]

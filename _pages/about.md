@@ -37,6 +37,8 @@ My current research focuses on two directions:
 - **GraphRAG & Retrieval Agents:** Graph-structured retrieval interfaces, RL search agents, and agent memory (*Harness-G*, *AtomicRAG*, *SRP-KGC*).
 - **Zero-Shot Anomaly Detection & Efficient Vision:** Language-free visual anomaly detection and defect-preserving token pruning (*VisualAD*, *KeepAD*, *FreqAnchorAD*).
 
+Recently, I have also been exploring **agent-driven 3D scene construction**, **UAV vision-language navigation (VLN)**, and **Sim-to-Real transfer**—bridging structured agent reasoning with embodied 3D environments.
+
 My work has been published at leading venues including **AAAI**, **CVPR**, **ICML**, and **IJCAI**, and recognized with the **National Scholarship for Postgraduates (2026)**. Beyond papers, I value reproducible code and practical research tooling—maintaining open-source implementations (such as [VisualAD](https://github.com/7HHHHH/VisualAD) and [Harness-G](https://github.com/7HHHHH/Harness-G)) alongside lightweight coding-agent skills including [latex-slides](https://github.com/7HHHHH/latex-slides) and [html-progress-report](https://github.com/7HHHHH/html-progress-report-skill).
 
 I am always glad to connect over shared research interests, collaborations, or research internship opportunities. Feel free to reach out via [email](mailto:hyn241513@gmail.com), explore my [projects](/projects/), or view my [CV](/cv/).
